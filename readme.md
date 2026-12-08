@@ -482,6 +482,8 @@ Typical SAML identity provider is an institution or a big corporation's internal
 
 - [The SSO Wall of Shame](https://sso.tax) - A documented rant on the excessive pricing practiced by SaaS providers to activate SSO on their product. The author's point is, as a core security feature, SSO should be reasonably priced and not part of an exclusive tier.
 
+- [SAML Metadata Checker](https://ssogen.ai/saml-metadata-checker/) - A browser-based utility for inspecting SAML metadata, entity IDs, service endpoints, certificates and common configuration issues.
+
 ## Secret Management
 
 Architectures, software and hardware allowing the storage and usage of secrets to allow for authentication and authorization, while maintaining the chain of trust.
